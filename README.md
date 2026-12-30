@@ -147,7 +147,7 @@ This project is intended for educational and research purposes only. It has not 
 
 - Ali Saleh
 - Fadhl Alsharif
-- [Frans Ebanza Ntikala](https://github.com/Ebz30)
+- [Frans Ebanza](https://github.com/Ebz30)
 - Moataz Elmalik
 
 Developed collaboratively as part of our Machine Learning course at Cyprus International University.
